@@ -4,4 +4,6 @@ This project combines a multilayer perceptron (MLP) with fuzzy logic to detect e
 
 ## Dataset
 
-Download the [190K+ Spam/Ham Email Dataset for Classification from Kaggle](https://www.kaggle.com/datasets/meruvulikith/190k-spam-ham-email-dataset-for-classification). Extract the archive and place the CSV in `data/raw/`.
+The project uses Enron-Spam, a collection of 33,716 labeled emails with separate subject and message fields. Download [Enron Spam Data from Kaggle](https://www.kaggle.com/datasets/marcelwiechmann/enron-spam-data) and extract the CSV to `data/raw/enron_spam_data.csv`.
+
+The [dataset inspection notebook](src/inspect_data.ipynb) checks missing values, duplicates, and the distribution of spam and ham.
